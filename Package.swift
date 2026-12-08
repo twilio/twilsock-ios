@@ -19,22 +19,22 @@ let package = Package(
               .target(name: "TwilioCommonLib"),
               .target(name: "TwilioStateMachine") 
           ],
-          path: "dummy"
+          path: "Dummy"
         ),
         .binaryTarget(
             name: "TwilioTwilsockLib",
-            url: "https://github.com/twilio/twilsock-ios/releases/download/v3.0.0/twilio-twilsock-ios-3.0.0.zip",
-            checksum: "aa80c8e97d9232e4c53a274f954ead1e648b913e12e120b3164349e9d51204cc"
+            url: "https://github.com/twilio/twilsock-ios/releases/download/v3.0.3/twilio-twilsock-ios-3.0.3.zip",
+            checksum: "f306789c61a8252d22c5c9b413c653bf49c85d6541c53c54679dc88298d2b076"
         ),
         .binaryTarget(
             name: "TwilioCommonLib",
-            url: "https://github.com/twilio/twilsock-ios/releases/download/v3.0.0/twilio-commonLib-ios-3.0.0.zip",
-            checksum: "b53fd09c79ca2e86016fdc859ce77658abbb9dcddc24a7114bdf55754e2d672f"
+            url: "https://github.com/twilio/twilsock-ios/releases/download/v3.0.3/twilio-commonLib-ios-3.0.3.zip",
+            checksum: "7badc7b2a122e8d8bd25d0c9d2bc0a2347239285d67731e407ed365770843695"
         ),
         .binaryTarget(
             name: "TwilioStateMachine",
-            url: "https://github.com/twilio/twilsock-ios/releases/download/v3.0.0/twilio-stateMachine-ios-3.0.0.zip",
-            checksum: "d550f3e26b48f31fbbb987a2c1e0e8722c7df6467c1ebe75924bbebbe5e83953"
+            url: "https://github.com/twilio/twilsock-ios/releases/download/v3.0.3/twilio-stateMachine-ios-3.0.3.zip",
+            checksum: "776bc76281ce55047f20c4b6753857d4bc8c6d479f8f72db4159e9643ff6bf48"
         )
     ]
 )
